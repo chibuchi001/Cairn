@@ -1,0 +1,31 @@
+{
+  "name": "cairn",
+  "version": "1.0.0",
+  "description": "Cairn – Solana smart transaction stack: Jito bundles, Yellowstone Geyser streaming, lifecycle tracking, AI-assisted retry",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node --project tsconfig.json src/index.ts",
+    "demo": "ts-node --project tsconfig.json src/index.ts",
+    "demo:fault": "FAULT_INJECTION=true ts-node --project tsconfig.json src/index.ts",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.3",
+    "@solana/web3.js": "^1.91.8",
+    "@triton-one/yellowstone-grpc": "^0.5.1",
+    "axios": "^1.6.8",
+    "bs58": "^4.0.1",
+    "dotenv": "^16.4.5",
+    "winston": "^3.13.0",
+    "ws": "^8.17.0"
+  },
+  "devDependencies": {
+    "@types/bs58": "^4.0.4",
+    "@types/node": "^20.12.7",
+    "@types/ws": "^8.5.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}

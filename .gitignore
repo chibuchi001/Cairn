@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Environment – never commit secrets
+.env
+
+# Node (legacy TS files)
+node_modules/
+
+# Logs (generated at runtime – commit the empty placeholder only)
+logs/lifecycle.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
